@@ -1,0 +1,43 @@
+Lista de Exercícios
+1. Par ou ímpar
+R:
+Peça um número ao usuário e informe se ele é par ou ímpar.
+
+2. Maior de dois números
+Solicite dois números e mostre qual é o maior (ou se são iguais).
+
+3. Aprovação de aluno
+Peça a nota de um aluno e informe:
+o Aprovado (nota ≥ 7)
+o Recuperação (5 ≤ nota &lt; 7)
+o Reprovado (nota &lt; 5)
+
+4. Classificação de idade
+Receba a idade e classifique:
+o Criança (0–12)
+o Adolescente (13–17)
+o Adulto (18–59)
+o Idoso (60+)
+
+5. Senha correta
+Defina uma senha fixa no código. Peça ao usuário para digitar e informe se está
+correta ou incorreta.
+
+6. Positivo, negativo ou zero
+Peça um número e diga se ele é positivo, negativo ou zero.
+
+7. Calculadora simples
+Peça dois números e uma operação (+, -, *, /). Use if/elif para calcular o
+resultado.
+
+8. Dia da semana
+Peça um número de 1 a 7 e mostre o dia correspondente (ex: 1 = domingo).
+
+9. Ano bissexto
+Solicite um ano e informe se ele é bissexto ou não.
+
+10. Desconto em compras
+Peça o valor de uma compra:
+ ≥ 100: 10% de desconto
+ ≥ 50 e &lt; 100: 5% de desconto
+ &lt; 50: sem desconto
