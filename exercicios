@@ -1,11 +1,11 @@
 Lista de Exercícios
 1. Par ou ímpar
-R:
+R:Para verificar se um número é par ou ímpar, utiliza-se o operador de resto da divisão (% em muitas linguagens) por 2. 
 Peça um número ao usuário e informe se ele é par ou ímpar.
-
 2. Maior de dois números
 Solicite dois números e mostre qual é o maior (ou se são iguais).
-
+R:Para determinar o maior de dois números, solicita-se a entrada de num1 e num2, comparando-os com uma estrutura condicional: se 
+, o primeiro é maior; se, o segundo é maior; caso contrário, são iguais. 
 3. Aprovação de aluno
 Peça a nota de um aluno e informe:
 o Aprovado (nota ≥ 7)
