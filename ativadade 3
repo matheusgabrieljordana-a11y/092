@@ -1,0 +1,280 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyPbvrY6o+z5ZKexTJAdddQB",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/matheusgabrieljordana-a11y/092/blob/main/ativadade%203\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import random\n",
+        "a = random.random()\n",
+        "print (a)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "8UdDNraoqvtE",
+        "outputId": "17add140-d084-44d2-fa72-dd27d3046187"
+      },
+      "execution_count": 5,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "0.3203290863767313\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import random\n",
+        "\n",
+        "a = random.randint(1,100)\n",
+        "\n",
+        "print (a)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "_TjCbVf_tT5G",
+        "outputId": "17ce47e7-892e-448a-e51d-a593b343f4c5"
+      },
+      "execution_count": 4,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "11\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/",
+          "height": 859
+        },
+        "id": "684ce896",
+        "outputId": "a4c5745d-3295-42d1-d536-573aee6e3ddf"
+      },
+      "source": [
+        "# Function to add two numbers\n",
+        "def add(x, y):\n",
+        "    return x + y\n",
+        "\n",
+        "# Function to subtract two numbers\n",
+        "def subtract(x, y):\n",
+        "    return x - y\n",
+        "\n",
+        "# Function to multiply two numbers\n",
+        "def multiply(x, y):\n",
+        "    return x * y\n",
+        "\n",
+        "# Function to divide two numbers\n",
+        "def divide(x, y):\n",
+        "    if y == 0:\n",
+        "        return \"Error! Division by zero.\"\n",
+        "    return x / y\n",
+        "\n",
+        "print(\"Select operation:\")\n",
+        "print(\"1. Add\")\n",
+        "print(\"2. Subtract\")\n",
+        "print(\"3. Multiply\")\n",
+        "print(\"4. Divide\")\n",
+        "\n",
+        "while True:\n",
+        "    choice = input(\"Enter choice(1/2/3/4): \")\n",
+        "\n",
+        "    if choice in ('1', '2', '3', '4'):\n",
+        "        try:\n",
+        "            num1 = float(input(\"Enter first number: \"))\n",
+        "            num2 = float(input(\"Enter second number: \"))\n",
+        "        except ValueError:\n",
+        "            print(\"Invalid input. Please enter numbers only.\")\n",
+        "            continue\n",
+        "\n",
+        "        if choice == '1':\n",
+        "            print(num1, \"+\", num2, \"=\", add(num1, num2))\n",
+        "        elif choice == '2':\n",
+        "            print(num1, \"-\", num2, \"=\", subtract(num1, num2))\n",
+        "        elif choice == '3':\n",
+        "            print(num1, \"*\", num2, \"=\", multiply(num1, num2))\n",
+        "        elif choice == '4':\n",
+        "            print(num1, \"/\", num2, \"=\", divide(num1, num2))\n",
+        "\n",
+        "        next_calculation = input(\"Let's do next calculation? (yes/no): \")\n",
+        "        if next_calculation == \"no\":\n",
+        "          break\n",
+        "    else:\n",
+        "        print(\"Invalid input. Please enter a valid operation choice.\")"
+      ],
+      "execution_count": 1,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Select operation:\n",
+            "1. Add\n",
+            "2. Subtract\n",
+            "3. Multiply\n",
+            "4. Divide\n",
+            "Enter choice(1/2/3/4): 4\n",
+            "Enter first number: 1\n",
+            "Enter second number: 2\n",
+            "1.0 / 2.0 = 0.5\n",
+            "Let's do next calculation? (yes/no): 3\n",
+            "Enter choice(1/2/3/4): 4\n",
+            "Enter first number: 4\n",
+            "Enter second number: 56\n",
+            "4.0 / 56.0 = 0.07142857142857142\n",
+            "Let's do next calculation? (yes/no): 6\n",
+            "Enter choice(1/2/3/4): 1\n",
+            "Enter first number: 2\n",
+            "Enter second number: 3\n",
+            "2.0 + 3.0 = 5.0\n",
+            "Let's do next calculation? (yes/no): 4\n",
+            "Enter choice(1/2/3/4): 5\n",
+            "Invalid input. Please enter a valid operation choice.\n",
+            "Enter choice(1/2/3/4): 5\n",
+            "Invalid input. Please enter a valid operation choice.\n",
+            "Enter choice(1/2/3/4): 1\n",
+            "Enter first number: 1\n",
+            "Enter second number: 1\n",
+            "1.0 + 1.0 = 2.0\n"
+          ]
+        },
+        {
+          "output_type": "error",
+          "ename": "KeyboardInterrupt",
+          "evalue": "Interrupted by user",
+          "traceback": [
+            "\u001b[0;31m---------------------------------------------------------------------------\u001b[0m",
+            "\u001b[0;31mKeyboardInterrupt\u001b[0m                         Traceback (most recent call last)",
+            "\u001b[0;32m/tmp/ipykernel_2631/2889017998.py\u001b[0m in \u001b[0;36m<cell line: 0>\u001b[0;34m()\u001b[0m\n\u001b[1;32m     43\u001b[0m             \u001b[0mprint\u001b[0m\u001b[0;34m(\u001b[0m\u001b[0mnum1\u001b[0m\u001b[0;34m,\u001b[0m \u001b[0;34m\"/\"\u001b[0m\u001b[0;34m,\u001b[0m \u001b[0mnum2\u001b[0m\u001b[0;34m,\u001b[0m \u001b[0;34m\"=\"\u001b[0m\u001b[0;34m,\u001b[0m \u001b[0mdivide\u001b[0m\u001b[0;34m(\u001b[0m\u001b[0mnum1\u001b[0m\u001b[0;34m,\u001b[0m \u001b[0mnum2\u001b[0m\u001b[0;34m)\u001b[0m\u001b[0;34m)\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[1;32m     44\u001b[0m \u001b[0;34m\u001b[0m\u001b[0m\n\u001b[0;32m---> 45\u001b[0;31m         \u001b[0mnext_calculation\u001b[0m \u001b[0;34m=\u001b[0m \u001b[0minput\u001b[0m\u001b[0;34m(\u001b[0m\u001b[0;34m\"Let's do next calculation? (yes/no): \"\u001b[0m\u001b[0;34m)\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[0m\u001b[1;32m     46\u001b[0m         \u001b[0;32mif\u001b[0m \u001b[0mnext_calculation\u001b[0m \u001b[0;34m==\u001b[0m \u001b[0;34m\"no\"\u001b[0m\u001b[0;34m:\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[1;32m     47\u001b[0m           \u001b[0;32mbreak\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n",
+            "\u001b[0;32m/usr/local/lib/python3.12/dist-packages/ipykernel/kernelbase.py\u001b[0m in \u001b[0;36mraw_input\u001b[0;34m(self, prompt)\u001b[0m\n\u001b[1;32m   1175\u001b[0m                 \u001b[0;34m\"raw_input was called, but this frontend does not support input requests.\"\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[1;32m   1176\u001b[0m             )\n\u001b[0;32m-> 1177\u001b[0;31m         return self._input_request(\n\u001b[0m\u001b[1;32m   1178\u001b[0m             \u001b[0mstr\u001b[0m\u001b[0;34m(\u001b[0m\u001b[0mprompt\u001b[0m\u001b[0;34m)\u001b[0m\u001b[0;34m,\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[1;32m   1179\u001b[0m             \u001b[0mself\u001b[0m\u001b[0;34m.\u001b[0m\u001b[0m_parent_ident\u001b[0m\u001b[0;34m[\u001b[0m\u001b[0;34m\"shell\"\u001b[0m\u001b[0;34m]\u001b[0m\u001b[0;34m,\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n",
+            "\u001b[0;32m/usr/local/lib/python3.12/dist-packages/ipykernel/kernelbase.py\u001b[0m in \u001b[0;36m_input_request\u001b[0;34m(self, prompt, ident, parent, password)\u001b[0m\n\u001b[1;32m   1217\u001b[0m             \u001b[0;32mexcept\u001b[0m \u001b[0mKeyboardInterrupt\u001b[0m\u001b[0;34m:\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[1;32m   1218\u001b[0m                 \u001b[0;31m# re-raise KeyboardInterrupt, to truncate traceback\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[0;32m-> 1219\u001b[0;31m                 \u001b[0;32mraise\u001b[0m \u001b[0mKeyboardInterrupt\u001b[0m\u001b[0;34m(\u001b[0m\u001b[0;34m\"Interrupted by user\"\u001b[0m\u001b[0;34m)\u001b[0m \u001b[0;32mfrom\u001b[0m \u001b[0;32mNone\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[0m\u001b[1;32m   1220\u001b[0m             \u001b[0;32mexcept\u001b[0m \u001b[0mException\u001b[0m\u001b[0;34m:\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[1;32m   1221\u001b[0m                 \u001b[0mself\u001b[0m\u001b[0;34m.\u001b[0m\u001b[0mlog\u001b[0m\u001b[0;34m.\u001b[0m\u001b[0mwarning\u001b[0m\u001b[0;34m(\u001b[0m\u001b[0;34m\"Invalid Message:\"\u001b[0m\u001b[0;34m,\u001b[0m \u001b[0mexc_info\u001b[0m\u001b[0;34m=\u001b[0m\u001b[0;32mTrue\u001b[0m\u001b[0;34m)\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n",
+            "\u001b[0;31mKeyboardInterrupt\u001b[0m: Interrupted by user"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "66a124bb"
+      },
+      "source": [
+        "## Jogo de Adivinhação"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "243c01eb",
+        "outputId": "f6fce7dd-8f71-4a11-9ae4-4b7e672bb578"
+      },
+      "source": [
+        "import random\n",
+        "\n",
+        "def guessing_game():\n",
+        "    secret_number = random.randint(1, 10)\n",
+        "    max_guesses = 3\n",
+        "    guesses_taken = 0\n",
+        "\n",
+        "    print(\"Bem-vindo ao Jogo de Adivinhação!\")\n",
+        "    print(\"Estou pensando em um número entre 1 e 10.\")\n",
+        "\n",
+        "    while guesses_taken < max_guesses:\n",
+        "        try:\n",
+        "            guess = int(input(f\"Você tem {max_guesses - guesses_taken} chances. Tente adivinhar o número: \"))\n",
+        "\n",
+        "            if not (1 <= guess <= 10):\n",
+        "                print(\"Por favor, digite um número entre 1 e 10.\")\n",
+        "                continue\n",
+        "\n",
+        "            guesses_taken += 1\n",
+        "\n",
+        "            if guess == secret_number:\n",
+        "                print(f\"Parabéns! Você adivinhou o número {secret_number} em {guesses_taken} tentativas!\")\n",
+        "                return\n",
+        "            elif guess < secret_number:\n",
+        "                print(\"Seu palpite é muito baixo.\")\n",
+        "            else:\n",
+        "                print(\"Seu palpite é muito alto.\")\n",
+        "\n",
+        "            # Proximity hints\n",
+        "            difference = abs(secret_number - guess)\n",
+        "            if difference == 1:\n",
+        "                print(\"Você está **QUENTE**!\")\n",
+        "            elif difference <= 3:\n",
+        "                print(\"Você está **MORNO**.\")\n",
+        "            else:\n",
+        "                print(\"Você está **FRIO**.\")\n",
+        "\n",
+        "        except ValueError:\n",
+        "            print(\"Entrada inválida. Por favor, digite um número inteiro.\")\n",
+        "\n",
+        "    print(f\"Suas {max_guesses} chances acabaram. O número secreto era {secret_number}.\")\n",
+        "\n",
+        "# Começar o jogo\n",
+        "guessing_game()"
+      ],
+      "execution_count": 2,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Bem-vindo ao Jogo de Adivinhação!\n",
+            "Estou pensando em um número entre 1 e 10.\n",
+            "Você tem 3 chances. Tente adivinhar o número: 5\n",
+            "Seu palpite é muito baixo.\n",
+            "Você está **FRIO**.\n",
+            "Você tem 2 chances. Tente adivinhar o número: 8\n",
+            "Seu palpite é muito baixo.\n",
+            "Você está **MORNO**.\n",
+            "Você tem 1 chances. Tente adivinhar o número: 4\n",
+            "Seu palpite é muito baixo.\n",
+            "Você está **FRIO**.\n",
+            "Suas 3 chances acabaram. O número secreto era 10.\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
